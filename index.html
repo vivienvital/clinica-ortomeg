@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TCCR6VDV');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clínica Ortomeg</title>
+<meta name="description" content="Ortopedia, Clínica Médica e Tratamento da Dor na Vila Moraes, São Paulo. Desde 1988 cuidando de você. Particular e convênios.">
+<meta property="og:title" content="Clínica Ortomeg | Ortopedia e Clínica Médica">
+<meta property="og:description" content="Desde 1988 cuidando de você. Ortopedia, Clínica Médica e Tratamento da Dor na Vila Moraes, SP.">
+<meta property="og:image" content="https://ortomeg.com.br/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ortomeg.com.br/">
+<link rel="canonical" href="https://ortomeg.com.br/">
+<link rel="icon" href="assets/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalClinic","name":"Clínica Ortomeg","image":"https://ortomeg.com.br/assets/fachada.jpg","url":"https://ortomeg.com.br/","telephone":"+55-11-2969-3700","address":{"@type":"PostalAddress","streetAddress":"Rua Simão Lopes, 124","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"07:30","closes":"18:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:30","closes":"16:00"}],"medicalSpecialty":["Orthopedic","PrimaryCare"]}
+</script>
+<style>
+:root{
+  --azul:#4bc2ee;
+  --azul-esc:#1d9fd0;
+  --azul-titulo:#0b76a4;
+  --preto:#000;
+  --grafite:#111;
+  --grafite-2:#1c1c1c;
+  --cinza:#f3f4f6;
+  --texto:#222;
+  --muted:#6b7280;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Montserrat',sans-serif;color:var(--texto);line-height:1.6;-webkit-font-smoothing:antialiased;background:#fff}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1180px,90%);margin:0 auto}
+h1,h2,h3{font-family:'Oxygen',sans-serif;font-weight:400;line-height:1.2}
+.eyebrow{font-size:.78rem;letter-spacing:.35em;text-transform:uppercase;color:#bfbfbf;margin-bottom:.9rem}
+.eyebrow.dark{color:var(--muted)}
+.destaque{color:var(--azul)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:.6rem;font-weight:600;font-size:1rem;padding:.95rem 1.9rem;border-radius:999px;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-azul{background:var(--azul);color:#fff;box-shadow:0 8px 24px rgba(75,194,238,.35)}
+.btn-azul:hover{background:var(--azul-esc);transform:translateY(-2px)}
+.btn-branco{background:#fff;color:var(--azul-esc);box-shadow:0 8px 24px rgba(0,0,0,.12)}
+.btn-branco:hover{transform:translateY(-2px)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);box-shadow:0 2px 18px rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;transition:height .3s}
+header.solid .nav{height:68px}
+.logo img{height:64px;width:auto;transition:height .3s}
+header.solid .logo img{height:50px}
+.menu{display:flex;align-items:center;gap:2.4rem;font-size:.85rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#333}
+.menu a:not(.btn):hover{color:var(--azul-esc)}
+.menu .btn{padding:.7rem 1.6rem;font-size:.85rem}
+.burger{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:#333;margin:5px auto;transition:.3s}
+
+/* Hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:#e9eaec url('assets/hero.jpg') right center/cover no-repeat;padding:120px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(236,237,239,.97) 0%,rgba(236,237,239,.85) 40%,rgba(236,237,239,0) 70%)}
+.hero .container{position:relative}
+.hero h1{font-size:clamp(2.8rem,6vw,4.6rem);color:var(--azul-titulo);font-weight:700;text-shadow:0 2px 6px rgba(0,0,0,.12);margin-bottom:1.1rem}
+.hero p{font-size:clamp(1.1rem,2vw,1.4rem);color:#333;margin-bottom:2.2rem;max-width:30ch}
+.hero .selo{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--azul-esc);background:#fff;padding:.4rem .9rem;border-radius:999px;margin-bottom:1.2rem;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+
+/* Experiência */
+.experiencia{background:var(--preto);padding:0 0 4rem}
+.exp-wrap{position:relative;border-radius:var(--radius);overflow:hidden;min-height:480px;background:url('assets/atendimento.jpg') center/cover;transform:translateY(-40px);display:flex;align-items:center}
+.exp-card{background:var(--grafite);color:#fff;padding:3rem;max-width:460px;margin:2.5rem;border-radius:10px}
+.exp-card p{font-size:1.2rem;line-height:1.8;color:#eee}
+.exp-card hr{border:0;border-top:1px solid var(--azul);margin-top:2rem}
+
+/* Tratamentos */
+.tratamentos{background:var(--grafite);color:#fff;padding:5rem 0;text-align:center}
+.tratamentos .intro{max-width:720px;margin:0 auto 3rem;color:#ddd;font-size:1.05rem}
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.trat{background:#fff;color:var(--texto);border-radius:var(--radius);overflow:hidden;text-align:left;transition:transform .25s}
+.trat:hover{transform:translateY(-4px)}
+.trat img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.trat div{padding:1.4rem 1.5rem 1.7rem}
+.trat h3{font-family:'Montserrat';font-weight:700;font-size:1.1rem;margin-bottom:.5rem}
+.trat p{font-size:.95rem;color:#555}
+
+/* Sobre */
+.sobre{background:var(--grafite-2);color:#fff;padding:6rem 0}
+.sobre-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:4rem;align-items:center}
+.sobre-img{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.sobre-img img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.sobre h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:1.4rem}
+.sobre p{color:#ddd;font-size:1rem;line-height:1.9;margin-bottom:2rem}
+.numeros{display:flex;gap:2.5rem;margin-bottom:2.2rem}
+.numeros strong{display:block;font-family:'Oxygen';font-size:2rem;color:var(--azul);line-height:1}
+.numeros span{font-size:.85rem;color:#bbb}
+
+/* Equipe */
+.equipe{background:var(--preto);color:#fff;padding:5.5rem 0}
+.equipe h2{color:var(--azul);font-size:2rem;margin-bottom:2.8rem;text-transform:uppercase}
+.medico{background:#fff;color:var(--texto);border-radius:var(--radius);overflow:hidden;text-align:center}
+.medico img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:center 20%}
+.medico div{padding:1.3rem 1rem 1.6rem}
+.medico h3{font-family:'Montserrat';font-weight:700;font-size:1.1rem}
+.medico span{color:#555}
+
+/* Convênios */
+.convenios{padding:5rem 0;text-align:center}
+.convenios h2{font-size:clamp(1.9rem,3.5vw,2.6rem);margin-bottom:.6rem}
+.convenios .sub{color:var(--muted);margin-bottom:3rem}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:1.2rem;align-items:center}
+.logos div{background:#fff;border:1px solid #eceef1;border-radius:12px;height:96px;display:flex;align-items:center;justify-content:center;padding:1rem}
+.logos img{max-height:56px;max-width:100%;object-fit:contain}
+.convenios .obs{margin-top:2rem;font-size:.9rem;color:var(--muted)}
+
+/* Contato */
+.contato{background:var(--preto);padding:5rem 0}
+.contato-box{display:grid;grid-template-columns:1.1fr 1fr;background:#fff;border-radius:var(--radius);overflow:hidden}
+.galeria{position:relative;min-height:440px;background:#ddd}
+.galeria img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.galeria img.ativa{opacity:1}
+.galeria button{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.9);cursor:pointer;font-size:1.3rem;z-index:2;box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.galeria .prev{left:14px}.galeria .next{right:14px}
+.contato-info{padding:3.5rem}
+.contato-info h2{font-size:2rem}
+.contato-info .lema{color:var(--muted);margin-bottom:1.8rem}
+.linha{display:flex;gap:.8rem;align-items:flex-start;margin-bottom:1rem}
+.linha svg{width:22px;height:22px;flex:none;color:var(--azul-esc);margin-top:2px}
+.linha a{color:#2a3a8a;font-weight:500}
+.linha a:hover{color:var(--azul-esc)}
+.contato-info .nota{margin:1.5rem 0 2rem;color:#444}
+
+/* Cuide da saúde */
+.cuide{padding:5.5rem 0;text-align:center}
+.cuide h2{font-size:clamp(2rem,4vw,2.8rem)}
+.cuide .sub{color:#444;margin:.4rem 0 2.5rem}
+.cuide hr{border:0;border-top:1px solid var(--azul);margin-bottom:3rem}
+.serv{background:var(--cinza);border-radius:var(--radius);padding:2.4rem 1.8rem;display:flex;flex-direction:column;align-items:center;gap:1.1rem}
+.serv .ico{width:64px;height:64px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--azul-esc);box-shadow:0 6px 16px rgba(75,194,238,.2)}
+.serv .ico svg{width:30px;height:30px}
+.serv p{font-size:.98rem;color:#333}
+.cuide .btn{margin-top:3rem}
+
+/* Depoimentos */
+.depo{background:var(--grafite-2);color:#fff;padding:5.5rem 0}
+.depo-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.depo h2{font-size:clamp(1.7rem,3vw,2.2rem);font-family:'Montserrat';font-weight:600;margin-bottom:1.3rem}
+.depo .intro p{color:#ccc;line-height:1.8;margin-bottom:2rem}
+.dep{background:var(--preto);border-radius:var(--radius);padding:1.8rem}
+.dep p{color:#ddd;font-size:.95rem;line-height:1.8;margin-bottom:1rem}
+.dep footer{display:flex;align-items:center;gap:1rem;font-weight:700}
+.estrelas{color:var(--azul);letter-spacing:.1em}
+
+/* Como chegar */
+.chegar{padding:5rem 0}
+.chegar-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:2.5rem;align-items:stretch}
+.chegar h2{font-size:1.9rem;text-transform:uppercase;margin-bottom:.3rem}
+.chegar .end{font-size:1.25rem;font-family:'Oxygen';margin:1rem 0 2rem}
+.horario{background:var(--cinza);border-radius:var(--radius);padding:1.6rem;margin-bottom:1.8rem}
+.horario h3{font-family:'Montserrat';font-weight:700;color:var(--azul-esc);font-size:.95rem;margin-bottom:.8rem}
+.horario li{list-style:none;display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px solid #e2e4e8;font-size:.95rem}
+.horario li:last-child{border:0}
+.horario li strong{font-weight:600}
+.mapa{border-radius:var(--radius);overflow:hidden;min-height:380px;background:#eee}
+.mapa iframe{width:100%;height:100%;min-height:380px;border:0}
+
+/* Rodapé */
+footer.rodape{border-top:1px solid #eee;padding:3.5rem 0 1.5rem;font-size:.9rem}
+.rod-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;align-items:start;padding-bottom:2rem;border-bottom:1px solid #e5e7eb}
+.rod-grid img{height:84px;width:auto}
+.rod-grid h4{color:var(--azul-esc);font-size:.85rem;margin-bottom:.8rem}
+.rod-grid p,.rod-grid a{display:block;color:#444;margin-bottom:.35rem}
+.rod-grid a:hover{color:var(--azul-esc)}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding-top:1.4rem;color:#777;font-size:.82rem}
+.copy a:hover{color:var(--azul-esc)}
+
+/* WhatsApp flutuante */
+.wpp-float{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.45);z-index:60;transition:transform .2s}
+.wpp-float:hover{transform:scale(1.07)}
+.wpp-float svg{width:32px;height:32px}
+
+/* Animação de entrada */
+.rev{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rev.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* Responsivo */
+@media (max-width:980px){
+  .logos{grid-template-columns:repeat(4,1fr)}
+  .sobre-grid,.contato-box,.depo-grid,.chegar-grid{grid-template-columns:1fr}
+  .sobre-grid{gap:2.5rem}
+  .rod-grid{grid-template-columns:1fr 1fr}
+  .rod-grid > div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px){
+  .menu{position:fixed;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:.5rem 0 1.5rem;box-shadow:0 12px 24px rgba(0,0,0,.08);transform:translateY(-140%);transition:transform .3s}
+  .menu.aberto{transform:none}
+  .menu a:not(.btn){padding:1rem;width:100%;text-align:center}
+  .menu .btn{margin-top:.6rem}
+  .burger{display:block}
+  .burger.x span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .burger.x span:nth-child(2){opacity:0}
+  .burger.x span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  header{background:rgba(255,255,255,.96)}
+  .nav,header.solid .nav{height:68px}
+  .logo img,header.solid .logo img{height:50px}
+  .hero{min-height:auto;padding:110px 0 0;background:#e9eaec;flex-direction:column;align-items:stretch}
+  .hero::before{display:none}
+  .hero .container{padding-bottom:2rem}
+  .hero-mob{display:block!important;height:300px;background:url('assets/hero.jpg') 75% center/cover}
+  .exp-wrap{min-height:auto;transform:translateY(-24px);flex-direction:column;background:none}
+  .exp-wrap::before{content:"";display:block;width:100%;height:230px;background:url('assets/atendimento.jpg') center/cover}
+  .exp-card{margin:0;max-width:none;border-radius:0;padding:2rem 1.6rem}
+  .exp-card p{font-size:1.05rem}
+  .cards-3{grid-template-columns:1fr}
+  .logos{grid-template-columns:repeat(3,1fr);gap:.8rem}
+  .logos div{height:78px;padding:.7rem}
+  .logos img{max-height:44px}
+  .galeria{min-height:260px}
+  .contato-info{padding:2.2rem 1.6rem}
+  .numeros{gap:1.6rem}
+  .rod-grid{grid-template-columns:1fr}
+  .copy{flex-direction:column;text-align:center;align-items:center}
+  .btn{width:100%;justify-content:center}
+  .menu .btn{width:auto}
+}
+
+/* Botão de WhatsApp por especialidade */
+.esp-btn{display:inline-flex;align-items:center;gap:.5rem;margin-top:1rem;font-size:.88rem;font-weight:600;color:var(--azul-esc);border:1.5px solid var(--azul);border-radius:999px;padding:.55rem 1.1rem;transition:background .2s,color .2s}
+.esp-btn svg{width:17px;height:17px;flex:none}
+.esp-btn:hover{background:var(--azul);color:#fff}
+@media (max-width:760px){
+  .tratamentos .cards-3{gap:1rem}
+  .trat{display:grid;grid-template-columns:112px 1fr}
+  .trat img{height:100%;aspect-ratio:auto;min-height:150px}
+  .trat div{padding:1rem 1.1rem 1.1rem}
+  .trat h3{font-size:1rem;margin-bottom:.3rem}
+  .trat p{font-size:.86rem;line-height:1.5}
+  .esp-btn{margin-top:.7rem;padding:.45rem .9rem;font-size:.82rem}
+}
+
+/* Faixa de confiança */
+.faixa{background:var(--azul);color:#fff;padding:1.15rem 0;position:relative;z-index:2}
+.faixa ul{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1.5rem}
+.faixa li{display:flex;align-items:center;gap:.65rem;font-weight:600;font-size:.95rem;white-space:nowrap}
+.faixa li+li{border-left:1px solid rgba(255,255,255,.35);padding-left:1.5rem}
+.faixa svg{width:24px;height:24px;flex:none}
+.faixa + .experiencia{padding-top:3.5rem}
+.faixa + .experiencia .exp-wrap{transform:none}
+
+/* Barra fixa no celular + telefone no topo */
+.tel-topo,.barra-mob,.nav-dir{display:none}
+@media (max-width:980px){
+  .faixa ul{display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.2rem}
+  .faixa li+li{border:0;padding-left:0}
+}
+@media (max-width:760px){
+  .faixa{padding:1rem 0}
+  .faixa li{font-size:.82rem;white-space:normal;line-height:1.3;gap:.5rem}
+  .faixa svg{width:20px;height:20px}
+  .faixa + .experiencia{padding-top:2rem}
+  .wpp-float{display:none}
+  body{padding-bottom:76px}
+  .nav-dir{display:flex;align-items:center;gap:.3rem}
+  .tel-topo{display:flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:50%;color:var(--azul-esc);background:rgba(75,194,238,.12)}
+  .tel-topo svg{width:20px;height:20px}
+  .barra-mob{display:grid;grid-template-columns:1.25fr 1fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(8px);box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+  .barra-mob a{display:flex;align-items:center;justify-content:center;gap:.5rem;height:50px;border-radius:12px;font-weight:700;font-size:.98rem}
+  .barra-mob svg{width:21px;height:21px}
+  .barra-mob .b-wpp{background:#25d366;color:#fff}
+  .barra-mob .b-tel{background:#fff;color:var(--azul-esc);border:1.5px solid var(--azul)}
+}
+
+/* Ponte entre as páginas */
+.ponte{padding:4.5rem 0 0}
+.ponte-box{display:grid;grid-template-columns:220px 1fr auto;align-items:center;gap:2.5rem;background:linear-gradient(120deg,#eaf8fd 0%,#f5fbfe 100%);border:1px solid #d5eff9;border-radius:var(--radius);overflow:hidden;padding-right:2.8rem}
+.ponte-box img{width:100%;height:100%;min-height:190px;object-fit:cover}
+.ponte .eyebrow{color:var(--azul-esc);margin-bottom:.5rem;letter-spacing:.25em}
+.ponte h2{font-size:clamp(1.4rem,2.4vw,1.85rem);margin-bottom:.5rem}
+.ponte p{color:#555;font-size:.98rem}
+.ponte .btn{white-space:nowrap}
+.menu .link-pag{color:var(--azul-esc);font-weight:600}
+@media (max-width:980px){.ponte-box{grid-template-columns:160px 1fr;padding-right:0}.ponte-box .btn{grid-column:1/-1;margin:0 1.6rem 1.6rem}.ponte-box > div{padding:1.6rem 1.6rem 0 0}}
+@media (max-width:760px){.ponte{padding-top:3.5rem}.ponte-box{grid-template-columns:1fr;gap:0}.ponte-box img{min-height:0;height:170px}.ponte-box > div{padding:1.5rem 1.4rem 1.2rem}.ponte-box .btn{margin:0 1.4rem 1.4rem;width:auto}}
+
+/* Perguntas frequentes */
+.faq{padding:5.5rem 0;background:var(--cinza)}
+.faq-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:3.5rem;align-items:start}
+.faq h2{font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:1rem}
+.faq .lado p{color:#555;margin-bottom:1.8rem}
+.faq details{background:#fff;border:1px solid #e5e7eb;border-radius:12px;margin-bottom:.8rem;transition:box-shadow .2s}
+.faq details[open]{box-shadow:0 8px 24px rgba(0,0,0,.06);border-color:#d5eff9}
+.faq summary{list-style:none;cursor:pointer;padding:1.15rem 3.2rem 1.15rem 1.4rem;font-weight:600;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:1.3rem;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:rgba(75,194,238,.14);color:var(--azul-esc);display:flex;align-items:center;justify-content:center;font-size:1.2rem;line-height:1;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 1.4rem 1.3rem;color:#555;font-size:.96rem}
+.faq details a{color:var(--azul-esc);font-weight:600}
+@media (max-width:980px){.faq-grid{grid-template-columns:1fr;gap:1.5rem}}
+.copy .legal{display:flex;gap:1.2rem;flex-wrap:wrap}
+
+/* Hero no celular: foto de fundo com o texto por cima (como no site antigo) */
+@media (max-width:760px){
+  .hero{min-height:78svh;padding:100px 0 2.8rem;background:#e9eaec url('assets/hero.jpg') 82% center/cover no-repeat;justify-content:center;text-align:center}
+  .hero::before{display:block;background:linear-gradient(180deg,rgba(238,239,241,.15) 0%,rgba(238,239,241,.5) 40%,rgba(238,239,241,.5) 75%,rgba(238,239,241,.2) 100%)}
+  .hero .container{padding-bottom:0}
+  .hero h1{text-shadow:0 0 18px rgba(255,255,255,.95),0 0 4px rgba(255,255,255,.9)}
+  .hero p{color:#1a1a1a;text-shadow:0 0 12px rgba(255,255,255,.9),0 0 3px rgba(255,255,255,.9)}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero-mob{display:none!important}
+}
+</style>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quais convênios vocês atendem?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos SulAmérica, Porto Seguro Saúde, Amil, Saúde Caixa, Seguros Unimed, Central Nacional Unimed, Vivest, Mediservice, Postal Saúde, Rede Gama Saúde, Care Plus e Itaú, além de consultas particulares. Se o seu convênio não estiver na lista, confirme com a recepção pelo WhatsApp."}}, {"@type": "Question", "name": "Vocês atendem particular?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Atendemos consultas particulares e pelos convênios listados acima."}}, {"@type": "Question", "name": "Como faço para agendar uma consulta?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo WhatsApp (11) 94547-0138 ou pelo telefone (11) 2969-3700. A recepção confirma o horário e o seu convênio."}}, {"@type": "Question", "name": "Qual é o horário de atendimento?", "acceptedAnswer": {"@type": "Answer", "text": "De segunda a quinta, das 07:30 às 18:30, e às sextas, das 07:30 às 16:00. Aos sábados e domingos a clínica fica fechada."}}, {"@type": "Question", "name": "Posso mandar mensagem fora do horário?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Deixe sua mensagem no WhatsApp e a recepção responde no próximo horário de atendimento."}}, {"@type": "Question", "name": "Vocês fazem consultas por telemedicina?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Além das consultas presenciais, oferecemos consultas de telemedicina. Fale com a recepção para saber a disponibilidade."}}, {"@type": "Question", "name": "Quais problemas o ortopedista atende?", "acceptedAnswer": {"@type": "Answer", "text": "Dores e lesões na coluna, nas articulações (joelho, ombro, quadril, tornozelo), nos ossos e nos músculos, sejam agudas ou crônicas."}}, {"@type": "Question", "name": "Onde fica a clínica?", "acceptedAnswer": {"@type": "Answer", "text": "Na Rua Simão Lopes, 124, Vila Moraes, São Paulo (SP). O mapa está logo abaixo."}}]}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TCCR6VDV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wpp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.44-9.43a9.37 9.37 0 0 1 9.42 9.44c0 5.2-4.23 9.43-9.43 9.43zm8.03-17.46A11.27 11.27 0 0 0 12.04.72C5.79.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.65l6.05-1.59a11.3 11.3 0 0 0 5.4 1.37h.01c6.25 0 11.34-5.09 11.34-11.34 0-3.03-1.18-5.88-3.33-8.03z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+</svg>
+
+<header id="topo">
+  <div class="container nav">
+    <a href="#inicio" class="logo" aria-label="Clínica Ortomeg"><img src="assets/logo.png" alt="Clínica Ortomeg"></a>
+    <nav class="menu" id="menu">
+      <a href="#inicio">Home</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#profissionais">Profissionais</a>
+      <a href="/clinica" class="link-pag">Clínica médica</a>
+      <a href="#contato" class="btn btn-azul">Contato</a>
+    </nav>
+    <div class="nav-dir"><a class="tel-topo" href="tel:+551129693700" aria-label="Ligar para a clínica"><svg><use href="#i-tel"/></svg></a><button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button></div>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <span class="selo">Vila Moraes · São Paulo</span>
+    <h1>Clínica Ortomeg</h1>
+    <p>Ortopedia e Clínica Médica<br>Desde 1988 cuidando de você</p>
+    <a class="btn btn-branco" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agende uma consulta</a>
+  </div>
+  <div class="hero-mob" style="display:none"></div>
+</section>
+
+<!-- FAIXA DE CONFIANÇA -->
+<section class="faixa" aria-label="Destaques da clínica">
+  <ul class="container"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.2 12.6 7 22l5-3 5 3-1.2-9.4"/></svg><span>Desde 1988</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg><span>Particular e convênios</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg><span>Ortopedia e Clínica Médica</span></li><li><svg><use href="#i-pin"/></svg><span>Vila Moraes · São Paulo</span></li></ul>
+</section>
+
+<!-- EXPERIÊNCIA -->
+<section class="experiencia">
+  <div class="container">
+    <div class="exp-wrap rev">
+      <div class="exp-card">
+        <p class="eyebrow">Experiência</p>
+        <p>Nossa equipe de especialistas está empenhada em oferecer cuidados de alto nível. Junte-se a nós nesta jornada em direção a uma vida mais saudável e forte.</p>
+        <hr>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ESPECIALIDADES -->
+<section class="tratamentos" id="especialidades">
+  <div class="container">
+    <p class="eyebrow">Especialidades</p>
+    <p class="intro rev">Os tratamentos com os nossos especialistas podem te ajudar com diversos problemas de saúde que acometem a população em geral, sejam eles agudos ou crônicos.</p>
+    <div class="cards-3">
+      <article class="trat rev">
+        <img src="assets/trat-ortopedia.jpg" alt="Homem com dor nas costas" loading="lazy">
+        <div><h3>Ortopedia</h3><p>Consultas em ortopedia geral: coluna, articulações, ossos e músculos.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta+com+ortopedista&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar ortopedista</a></div>
+      </article>
+      <article class="trat rev">
+        <img src="assets/trat-dor.jpg" alt="Mulher com dor no pescoço" loading="lazy">
+        <div><h3>Tratamento da dor</h3><p>Para quem convive com dor, aguda ou crônica, e busca resolver o que está incomodando.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta+para+tratamento+da+dor&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar consulta</a></div>
+      </article>
+      <article class="trat rev">
+        <img src="assets/hero-clinica.jpg" alt="Médico fazendo anotações no consultório" loading="lazy">
+        <div><h3>Clínico geral</h3><p>Avaliação clínica completa, diagnóstico e acompanhamento de doenças como pressão alta e diabetes.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta+com+cl%C3%ADnico+geral&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar clínico geral</a></div>
+      </article>
+      <article class="trat rev">
+        <img src="assets/familia.jpg" alt="Mãos protegendo uma família de papel com coração" loading="lazy">
+        <div><h3>Check-up</h3><p>Exames de rotina e avaliação preventiva, de acordo com a sua idade e o seu histórico.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+um+check-up&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar check-up</a></div>
+      </article>
+      <article class="trat rev">
+        <img src="assets/pediatria.jpg" alt="Bebê em consulta pediátrica" loading="lazy">
+        <div><h3>Pediatria</h3><p>Crescimento, vacinação, prevenção de doenças e orientações para uma infância saudável.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta+de+pediatria&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar pediatria</a></div>
+      </article>
+      <article class="trat rev">
+        <img src="assets/geriatria.jpg" alt="Senhora idosa sentada" loading="lazy">
+        <div><h3>Geriatria</h3><p>Acompanhamento de idosos com foco em qualidade de vida, memória, mobilidade e saúde mental.</p><a class="esp-btn" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta+de+geriatria&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agendar geriatria</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="container sobre-grid">
+    <div class="sobre-img rev"><img src="assets/fachada.jpg" alt="Fachada da Clínica Ortomeg na Rua Simão Lopes" loading="lazy"></div>
+    <div class="rev">
+      <p class="eyebrow">Sobre nós</p>
+      <h2>Por que somos um novo conceito de clínica?</h2>
+      <p>A Ortomeg é uma clínica localizada em São Paulo, especializada em Ortopedia e Clínica Médica. Nosso objetivo é oferecer um atendimento de excelência, com as técnicas e tecnologias mais modernas disponíveis. Com uma equipe de médicos qualificados e experientes, oferecemos um tratamento personalizado e eficaz para cada paciente, sempre em busca da recuperação completa e de mais qualidade de vida.</p>
+      <div class="numeros">
+        <div><strong>1988</strong><span>cuidando de você</span></div>
+        <div><strong>12+</strong><span>convênios atendidos</span></div>
+      </div>
+      <a class="btn btn-azul" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agende uma consulta</a>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section class="equipe" id="profissionais">
+  <div class="container">
+    <p class="eyebrow">Profissionais</p>
+    <h2>Nossa equipe</h2>
+    <div class="cards-3">
+      <article class="medico rev"><img src="assets/dr-luiz-felipe.jpg" alt="Dr. Luiz Felipe" loading="lazy"><div><h3>Dr. Luiz Felipe</h3><span>Médico de Família</span></div></article>
+      <article class="medico rev"><img src="assets/dr-victor-picchi.jpg" alt="Dr. Victor Picchi" loading="lazy"><div><h3>Dr. Victor Picchi</h3><span>Ortopedista</span></div></article>
+      <article class="medico rev"><img src="assets/dr-samuel-jakoski.jpg" alt="Dr. Samuel Henrique Jakoski" loading="lazy"><div><h3>Dr. Samuel Henrique Jakoski</h3><span>Ortopedista</span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- PONTE ENTRE PÁGINAS -->
+<section class="ponte">
+  <div class="container">
+    <div class="ponte-box rev">
+      <img src="assets/pediatria.jpg" alt="Bebê em consulta pediátrica" loading="lazy">
+      <div>
+        <p class="eyebrow">Clínica médica</p>
+        <h2>Procura clínico geral, pediatra ou ginecologista?</h2>
+        <p>Conheça o atendimento com médico de família da Ortomeg: um só médico para crianças, adultos, mulheres e idosos.</p>
+      </div>
+      <a class="btn btn-azul" href="/clinica">Conhecer a clínica médica<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONVÊNIOS -->
+<section class="convenios">
+  <div class="container">
+    <h2>Convênios <span class="destaque">atendidos</span></h2>
+    <p class="sub">Atendemos particular e os principais convênios</p>
+    <div class="logos rev">
+      <div><img src="assets/convenios/sulamerica.png" alt="SulAmérica" loading="lazy"></div>
+      <div><img src="assets/convenios/porto-seguro.png" alt="Porto Seguro Saúde" loading="lazy"></div>
+      <div><img src="assets/convenios/amil.png" alt="Amil" loading="lazy"></div>
+      <div><img src="assets/convenios/saude-caixa.svg" alt="Saúde Caixa" loading="lazy"></div>
+      <div><img src="assets/convenios/seguros-unimed.png" alt="Seguros Unimed" loading="lazy"></div>
+      <div><img src="assets/convenios/unimed-central.png" alt="Central Nacional Unimed" loading="lazy"></div>
+      <div><img src="assets/convenios/vivest.png" alt="Vivest" loading="lazy"></div>
+      <div><img src="assets/convenios/mediservice.png" alt="Mediservice" loading="lazy"></div>
+      <div><img src="assets/convenios/postal-saude.png" alt="Postal Saúde" loading="lazy"></div>
+      <div><img src="assets/convenios/gama.png" alt="Rede Gama Saúde" loading="lazy"></div>
+      <div><img src="assets/convenios/careplus.png" alt="Care Plus" loading="lazy"></div>
+      <div><img src="assets/convenios/itau.png" alt="Itaú" loading="lazy"></div>
+    </div>
+    <p class="obs">Não encontrou o seu? Fale com a recepção pelo WhatsApp.</p>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="container">
+    <div class="contato-box rev">
+      <div class="galeria" id="galeria">
+        <img src="assets/clinica-1.jpg" alt="Recepção da Clínica Ortomeg" class="ativa">
+        <img src="assets/clinica-2.jpg" alt="Sala de espera da Clínica Ortomeg" loading="lazy">
+        <img src="assets/clinica-3.jpg" alt="Entrada da Clínica Ortomeg" loading="lazy">
+        <button class="prev" aria-label="Foto anterior">‹</button>
+        <button class="next" aria-label="Próxima foto">›</button>
+      </div>
+      <div class="contato-info">
+        <h2>Contato</h2>
+        <p class="lema">Entender para atender</p>
+        <div class="linha"><svg><use href="#i-pin"/></svg><span>Rua Simão Lopes, 124 · Vila Moraes · São Paulo, SP</span></div>
+        <div class="linha"><svg><use href="#i-tel"/></svg><a href="tel:+551129693700">(11) 2969-3700</a></div>
+        <div class="linha"><svg><use href="#i-wpp"/></svg><a href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener">(11) 94547-0138</a></div>
+        <p class="nota">Agende sua consulta pelo telefone ou WhatsApp.</p>
+        <a class="btn btn-azul" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agende uma consulta</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUIDE DA SUA SAÚDE -->
+<section class="cuide">
+  <div class="container">
+    <h2>Cuide da sua <span class="destaque">saúde</span></h2>
+    <p class="sub">Agende uma consulta com nossos especialistas</p>
+    <hr>
+    <div class="cards-3">
+      <div class="serv rev">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v2a5 5 0 0 0 10 0v-2"/><circle cx="20" cy="11" r="2"/></svg></div>
+        <p>Consultas médicas presenciais com ortopedistas e médico de família</p>
+      </div>
+      <div class="serv rev">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4M12 8v5M9.5 10.5h5"/></svg></div>
+        <p>Consultas de telemedicina</p>
+      </div>
+      <div class="serv rev">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/><path d="M3.5 12h4l2-3 3 6 2-3h6"/></svg></div>
+        <p>Diversos tratamentos nas áreas de dor, ortopedia e demais problemas de saúde</p>
+      </div>
+    </div>
+    <a class="btn btn-azul" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Agende uma consulta</a>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo">
+  <div class="container depo-grid">
+    <div class="intro rev">
+      <h2>O que nossos pacientes falam sobre a Ortomeg</h2>
+      <p>Prezamos pelo bom atendimento, pela excelência e pela agilidade em cada contato. Queremos que todos os nossos pacientes tenham a melhor experiência na nossa clínica.</p>
+      <a class="btn btn-azul" href="https://search.google.com/local/writereview?placeid=ChIJb_EGrGlbzpQRYxRkCs0mSrI" target="_blank" rel="noopener">Deixe sua avaliação no Google</a>
+    </div>
+    <div class="dep rev">
+      <p>"Estou muito satisfeita com o atendimento do Ortomeg! Os médicos são extremamente competentes e atenciosos. Sempre saio de lá com todas as minhas dúvidas esclarecidas. Recomendo a clínica para todos que buscam um serviço de qualidade em São Paulo."</p>
+      <footer>Maria <span class="estrelas">★★★★★</span></footer>
+    </div>
+    <div class="dep rev">
+      <p>"Excelente atendimento no Ortomeg! Profissionais extremamente capacitados e atenciosos, sempre dispostos a tirar todas as dúvidas. Recomendo a clínica para quem busca qualidade e eficiência em tratamentos médicos em São Paulo."</p>
+      <footer>Ana <span class="estrelas">★★★★★</span></footer>
+    </div>
+    <div class="dep rev">
+      <p>"Fui muito bem atendida na Ortomeg! Equipe médica super atenciosa e competente. Recomendo a todos que precisam de cuidados médicos de qualidade em São Paulo."</p>
+      <footer>Isabella <span class="estrelas">★★★★★</span></footer>
+    </div>
+  </div>
+</section>
+
+<!-- PERGUNTAS FREQUENTES -->
+<section class="faq" id="perguntas">
+  <div class="container faq-grid">
+    <div class="lado rev">
+      <p class="eyebrow dark">Dúvidas</p>
+      <h2>Perguntas frequentes</h2>
+      <p>Não encontrou o que procurava? A recepção responde pelo WhatsApp.</p>
+      <a class="btn btn-azul" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>Falar com a recepção</a>
+    </div>
+    <div class="rev">
+        <details><summary>Quais convênios vocês atendem?</summary><p>Atendemos SulAmérica, Porto Seguro Saúde, Amil, Saúde Caixa, Seguros Unimed, Central Nacional Unimed, Vivest, Mediservice, Postal Saúde, Rede Gama Saúde, Care Plus e Itaú, além de consultas particulares. Se o seu convênio não estiver na lista, confirme com a recepção pelo <a href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener">WhatsApp</a>.</p></details>
+        <details><summary>Vocês atendem particular?</summary><p>Sim. Atendemos consultas particulares e pelos convênios listados acima.</p></details>
+        <details><summary>Como faço para agendar uma consulta?</summary><p>Pelo <a href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener">WhatsApp (11) 94547-0138</a> ou pelo telefone <a href="tel:+551129693700">(11) 2969-3700</a>. A recepção confirma o horário e o seu convênio.</p></details>
+        <details><summary>Qual é o horário de atendimento?</summary><p>De segunda a quinta, das 07:30 às 18:30, e às sextas, das 07:30 às 16:00. Aos sábados e domingos a clínica fica fechada.</p></details>
+        <details><summary>Posso mandar mensagem fora do horário?</summary><p>Pode. Deixe sua mensagem no WhatsApp e a recepção responde no próximo horário de atendimento.</p></details>
+        <details><summary>Vocês fazem consultas por telemedicina?</summary><p>Sim. Além das consultas presenciais, oferecemos consultas de telemedicina. Fale com a recepção para saber a disponibilidade.</p></details>
+        <details><summary>Quais problemas o ortopedista atende?</summary><p>Dores e lesões na coluna, nas articulações (joelho, ombro, quadril, tornozelo), nos ossos e nos músculos, sejam agudas ou crônicas.</p></details>
+        <details><summary>Onde fica a clínica?</summary><p>Na Rua Simão Lopes, 124, Vila Moraes, São Paulo (SP). O mapa está logo abaixo.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- COMO CHEGAR -->
+<section class="chegar" id="como-chegar">
+  <div class="container chegar-grid">
+    <div class="rev">
+      <h2>Como chegar</h2>
+      <p class="eyebrow dark" style="letter-spacing:.1em">Localização</p>
+      <p class="end">Rua Simão Lopes, 124<br>Vila Moraes · São Paulo, SP</p>
+      <div class="horario">
+        <h3>Horário de atendimento</h3>
+        <ul>
+          <li>Segunda a quinta <strong>07:30 às 18:30</strong></li>
+          <li>Sexta <strong>07:30 às 16:00</strong></li>
+          <li>Sábado e domingo <strong>Fechado</strong></li>
+        </ul>
+      </div>
+      <a class="btn btn-azul" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Ortomeg&query_place_id=ChIJb_EGrGlbzpQRYxRkCs0mSrI" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Abrir no Google Maps</a>
+    </div>
+    <div class="mapa rev">
+      <iframe title="Mapa da Clínica Ortomeg" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Rua%20Sim%C3%A3o%20Lopes%2C%20124%20-%20Vila%20Moraes%2C%20S%C3%A3o%20Paulo%20-%20SP&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <div class="rod-grid">
+      <div><img src="assets/logo.png" alt="Clínica Ortomeg"></div>
+      <div>
+        <h4>Horário de atendimento</h4>
+        <p>Segunda a quinta: 07:30 às 18:30</p>
+        <p>Sexta: 07:30 às 16:00</p>
+        <h4 style="margin-top:1.2rem">Na Ortomeg</h4>
+        <a href="/clinica">Clínica médica e médico de família</a>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <p>Rua Simão Lopes, 124 · Vila Moraes · SP</p>
+        <a href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener">(11) 94547-0138</a>
+        <a href="tel:+551129693700">(11) 2969-3700</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>Copyright © Ortomeg. Todos os direitos reservados.</span>
+      <span class="legal"><a href="/politica-de-privacidade">Política de Privacidade</a><a href="https://instagram.com/vivienvital" target="_blank" rel="noopener">Feito com ❤️ por vivienvital</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wpp-float" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-wpp"/></svg></a>
+
+<nav class="barra-mob" aria-label="Contato rápido">
+  <a class="b-wpp" href="https://api.whatsapp.com/send/?phone=5511945470138&text=Ol%C3%A1%2C+gostaria+de+agendar+uma+consulta&type=phone_number&app_absent=0" target="_blank" rel="noopener"><svg><use href="#i-wpp"/></svg>WhatsApp</a>
+  <a class="b-tel" href="tel:+551129693700"><svg><use href="#i-tel"/></svg>Ligar</a>
+</nav>
+
+<script>
+// Header sólido ao rolar
+const topo=document.getElementById('topo');
+const onScroll=()=>topo.classList.toggle('solid',scrollY>40);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// Menu mobile
+const burger=document.getElementById('burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',()=>{menu.classList.toggle('aberto');burger.classList.toggle('x')});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('aberto');burger.classList.remove('x')}));
+
+// Galeria da clínica
+const fotos=[...document.querySelectorAll('#galeria img')];let atual=0,timer;
+const mostra=i=>{fotos[atual].classList.remove('ativa');atual=(i+fotos.length)%fotos.length;fotos[atual].classList.add('ativa')};
+const auto=()=>{clearInterval(timer);timer=setInterval(()=>mostra(atual+1),4500)};
+document.querySelector('#galeria .prev').onclick=()=>{mostra(atual-1);auto()};
+document.querySelector('#galeria .next').onclick=()=>{mostra(atual+1);auto()};
+auto();
+
+// Animação de entrada
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
