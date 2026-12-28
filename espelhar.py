@@ -14,4 +14,5 @@ for src,(dst,path) in mapa.items():
     open(f'{R}/{dst}','w',encoding='utf-8').write(s)
 shutil.rmtree(f'{R}/assets',ignore_errors=True)
 shutil.copytree(f'{W}/assets',f'{R}/assets',ignore=shutil.ignore_patterns('.DS_Store'))
+shutil.copy(f'{R}/assets/favicon.ico',f'{R}/favicon.ico')  # navegadores pedem /favicon.ico na raiz
 print('espelhado')

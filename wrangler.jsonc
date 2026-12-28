@@ -12,7 +12,7 @@
   "workers_dev": true,
   // Copia só os arquivos do site pra dist/ (evita subir .git e configs)
   "build": {
-    "command": "rm -rf dist && mkdir dist && cp -R index.html clinica.html politica-de-privacidade.html assets robots.txt sitemap.xml dist/ && find dist -name .DS_Store -delete"
+    "command": "rm -rf dist && mkdir dist && cp -R index.html clinica.html politica-de-privacidade.html assets favicon.ico robots.txt sitemap.xml dist/ && find dist -name .DS_Store -delete"
   },
   "assets": {
     "directory": "./dist",
