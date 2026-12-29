@@ -3,12 +3,11 @@
   "name": "ortomeg",
   "account_id": "ad0acfa8d8d0b8ca5cb14514660e52e1",
   "compatibility_date": "2026-11-01",
-  // Endereço provisório enquanto o ortomeg.com.br não está no Cloudflare.
-  // Quando o domínio estiver ativo, adicionar:
-  // "routes": [
-  //   { "pattern": "ortomeg.com.br", "custom_domain": true },
-  //   { "pattern": "www.ortomeg.com.br", "custom_domain": true }
-  // ],
+  "routes": [
+    { "pattern": "ortomeg.com.br", "custom_domain": true },
+    { "pattern": "www.ortomeg.com.br", "custom_domain": true }
+  ],
+  // Mantém o endereço provisório (ortomeg.contatovivienvital.workers.dev) pra revisão
   "workers_dev": true,
   // Copia só os arquivos do site pra dist/ (evita subir .git e configs)
   "build": {
