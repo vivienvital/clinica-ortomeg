@@ -334,6 +334,83 @@ footer.rodape{border-top:1px solid #eee;padding:3.5rem 0 1.5rem;font-size:.9rem}
   .hero p{margin-left:auto;margin-right:auto}
   .hero-mob{display:none!important}
 }
+
+/* ===== Luzes e brilhos ===== */
+/* Hero: luz azul suave que respira atrás do texto */
+.hero::after{content:"";position:absolute;width:560px;height:560px;left:-120px;top:50%;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle,rgba(75,194,238,.38) 0%,rgba(75,194,238,0) 65%);filter:blur(10px);pointer-events:none;animation:respira 9s ease-in-out infinite}
+.hero .container{z-index:1}
+@keyframes respira{0%,100%{opacity:.75;transform:translateY(-50%) scale(1)}50%{opacity:1;transform:translateY(-54%) scale(1.08)}}
+
+/* Seções escuras: luzes azuis difusas nos cantos */
+.tratamentos,.sobre,.equipe,.depo,.experiencia,.contato{position:relative;overflow:hidden;isolation:isolate}
+.tratamentos::before,.sobre::before,.equipe::before,.depo::before,.contato::before{content:"";position:absolute;z-index:-1;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(75,194,238,.26) 0%,rgba(75,194,238,0) 62%);pointer-events:none}
+.tratamentos::before{top:-260px;right:-180px}
+.sobre::before{bottom:-300px;left:-220px}
+.equipe::before{top:-240px;left:30%}
+.depo::before{bottom:-280px;right:-160px}
+.contato::before{top:-300px;left:-200px}
+.tratamentos::after,.equipe::after{content:"";position:absolute;z-index:-1;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(71,227,217,.16) 0%,rgba(71,227,217,0) 60%);bottom:-200px;left:-120px;pointer-events:none}
+.equipe::after{left:auto;right:-140px;bottom:-160px}
+
+/* Títulos azuis das seções escuras com leve brilho */
+.equipe h2,.numeros strong,.porque strong{text-shadow:0 0 22px rgba(75,194,238,.45)}
+
+/* Botões: reflexo de luz que atravessa no hover */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s ease}
+.btn:hover::after{transform:translateX(120%)}
+.btn-azul{background:linear-gradient(135deg,#5fd0f7 0%,#38b2e6 55%,#2aa3d9 100%)}
+.btn-azul:hover{box-shadow:0 10px 32px rgba(75,194,238,.55),0 0 0 4px rgba(75,194,238,.12)}
+.btn-azul > *{position:relative}
+
+/* Cards: borda que acende e foto que aproxima no hover */
+.trat,.esp,.medico{transition:transform .3s,box-shadow .3s}
+.trat:hover,.esp:hover,.medico:hover{box-shadow:0 0 0 1px rgba(75,194,238,.55),0 18px 40px rgba(75,194,238,.22)}
+.trat img,.esp img,.medico img{transition:transform .6s ease}
+.trat:hover img,.esp:hover img,.medico:hover img{transform:scale(1.05)}
+.trat,.esp .foto,.medico{overflow:hidden}
+.medico:hover{transform:translateY(-4px)}
+
+/* Faixa de confiança: brilho que passa de vez em quando */
+.faixa{overflow:hidden;background:linear-gradient(90deg,#3fb9e8,#4bc2ee 50%,#3fb9e8)}
+.faixa::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);animation:varre 7s ease-in-out infinite;pointer-events:none}
+@keyframes varre{0%,55%{left:-40%}100%{left:110%}}
+
+/* Cartão de experiência e depoimentos com borda de luz */
+.exp-card,.dep{box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 0 0 1px rgba(75,194,238,.14)}
+.dep{transition:box-shadow .3s,transform .3s}
+.dep:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(75,194,238,.4),0 14px 34px rgba(75,194,238,.15)}
+
+/* Fotos grandes com halo azul */
+.sobre-img,.exp-wrap,.contato-box{box-shadow:0 0 0 1px rgba(75,194,238,.25),0 0 60px rgba(75,194,238,.18),0 20px 50px rgba(0,0,0,.35)}
+
+/* Ícones dos serviços com halo */
+.serv .ico{box-shadow:0 0 0 6px rgba(75,194,238,.08),0 8px 22px rgba(75,194,238,.28)}
+
+/* WhatsApp flutuante com pulso suave */
+.wpp-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25d366;z-index:-1;animation:pulso 2.6s ease-out infinite}
+@keyframes pulso{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.6);opacity:0}}
+
+@media (max-width:760px){
+  .hero::after{width:380px;height:380px;left:50%;margin-left:-190px}
+  @keyframes respira{0%,100%{opacity:.7}50%{opacity:1}}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero::after,.faixa::after,.wpp-float::before{animation:none}
+  .btn::after{display:none}
+}
+
+/* Luzes dos fundos escuros em movimento lento */
+.tratamentos::before,.sobre::before,.equipe::before,.depo::before,.contato::before{animation:flutua-a 18s ease-in-out infinite alternate;will-change:transform}
+.sobre::before,.depo::before{animation-name:flutua-b;animation-duration:22s}
+.contato::before{animation-duration:20s;animation-delay:-6s}
+.tratamentos::after,.equipe::after{animation:flutua-c 16s ease-in-out infinite alternate;will-change:transform}
+@keyframes flutua-a{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-140px,90px) scale(1.12)}100%{transform:translate(-60px,170px) scale(.95)}}
+@keyframes flutua-b{0%{transform:translate(0,0) scale(1)}50%{transform:translate(160px,-80px) scale(1.1)}100%{transform:translate(260px,-20px) scale(.92)}}
+@keyframes flutua-c{0%{transform:translate(0,0)}50%{transform:translate(120px,-110px)}100%{transform:translate(220px,-40px)}}
+@media (prefers-reduced-motion:reduce){
+  .tratamentos::before,.sobre::before,.equipe::before,.depo::before,.contato::before,.tratamentos::after,.equipe::after{animation:none}
+}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quais convênios vocês atendem?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos SulAmérica, Porto Seguro Saúde, Amil, Saúde Caixa, Seguros Unimed, Central Nacional Unimed, Vivest, Mediservice, Postal Saúde, Rede Gama Saúde, Care Plus e Itaú, além de consultas particulares. Se o seu convênio não estiver na lista, confirme com a recepção pelo WhatsApp."}}, {"@type": "Question", "name": "Vocês atendem particular?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Atendemos consultas particulares e pelos convênios listados acima."}}, {"@type": "Question", "name": "Como faço para agendar uma consulta?", "acceptedAnswer": {"@type": "Answer", "text": "Pelo WhatsApp (11) 94547-0138 ou pelo telefone (11) 2969-3700. A recepção confirma o horário e o seu convênio."}}, {"@type": "Question", "name": "Qual é o horário de atendimento?", "acceptedAnswer": {"@type": "Answer", "text": "De segunda a quinta, das 07:30 às 18:30, e às sextas, das 07:30 às 16:00. Aos sábados e domingos a clínica fica fechada."}}, {"@type": "Question", "name": "Posso mandar mensagem fora do horário?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Deixe sua mensagem no WhatsApp e a recepção responde no próximo horário de atendimento."}}, {"@type": "Question", "name": "Vocês fazem consultas por telemedicina?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Além das consultas presenciais, oferecemos consultas de telemedicina. Fale com a recepção para saber a disponibilidade."}}, {"@type": "Question", "name": "O que é um médico de família?", "acceptedAnswer": {"@type": "Answer", "text": "É o médico que acompanha a saúde da família toda, em todas as idades: faz a avaliação clínica completa, trata e acompanha doenças, cuida da prevenção e encaminha para especialistas quando necessário."}}, {"@type": "Question", "name": "O médico de família atende crianças?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O acompanhamento inclui crianças, com foco em crescimento, vacinação e prevenção de doenças, além de adultos, mulheres e idosos."}}, {"@type": "Question", "name": "Onde fica a clínica?", "acceptedAnswer": {"@type": "Answer", "text": "Na Rua Simão Lopes, 124, Vila Moraes, São Paulo (SP). O mapa está logo abaixo."}}]}
